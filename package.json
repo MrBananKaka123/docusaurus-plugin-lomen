@@ -1,0 +1,15 @@
+{
+  "name": "docusaurus-plugin-lomen",
+  "version": "0.1.0",
+  "description": "Add Lomen Analytics, cookie-free web analytics with a built-in AI chat, to your Docusaurus site.",
+  "main": "index.js",
+  "types": "index.d.ts",
+  "files": ["index.js", "index.d.ts"],
+  "keywords": ["docusaurus", "docusaurus-plugin", "analytics", "web-analytics", "privacy", "cookieless", "lomen"],
+  "homepage": "https://lomenanalytics.com/?utm_source=docusaurus&utm_medium=referral&utm_campaign=launch-directories",
+  "repository": { "type": "git", "url": "git+https://github.com/MrBananKaka123/docusaurus-plugin-lomen.git" },
+  "bugs": "https://github.com/MrBananKaka123/docusaurus-plugin-lomen/issues",
+  "author": "Lomen Analytics",
+  "license": "MIT",
+  "peerDependencies": { "@docusaurus/core": "^3.0.0" }
+}
